@@ -10,7 +10,7 @@ import Book from '../models/book';
   template: `
     <div class="well">
       <div class="thumbnail pull-right">
-        <img src="//gravatar.com/avatar/{{ book.rating }}?s=80&default=wavatar"/>
+        <img src="./img/angular2-logo.svg"/>
       </div>
       <h2>{{ book.title }} <small>Stars {{ book.rating }}</small></h2>
       <p>{{ book.comment }}</p>
