@@ -9,7 +9,7 @@ import { Book } from '../shared';
 export class BookStoreService {
 
   private headers: Headers = new Headers();
-  private api: string = 'http://book-monkey2-api.angular2buch.de';
+  private api: string = 'https://api1.angular-buch.com';
   books: Book[];
 
   constructor(private http: Http) {
